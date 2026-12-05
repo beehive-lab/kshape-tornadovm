@@ -29,7 +29,7 @@ if [ ${#CONFIGS[@]} -eq 0 ]; then
   )
 fi
 
-(cd "$HERE" && ./mvnw -q -B compile -Dtornadovm.version="${TVM_VERSION:-8.1.0-jdk22plus}") || exit 1
+(cd "$HERE" && ./mvnw -q -B compile -Dtornadovm.version="${TVM_VERSION:-8.2.0-jdk22plus}") || exit 1
 
 for cfg in "${CONFIGS[@]}"; do
   IFS=: read -r name kind m L D k iters rep <<< "$cfg"
